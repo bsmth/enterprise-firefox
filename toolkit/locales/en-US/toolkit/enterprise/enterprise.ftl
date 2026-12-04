@@ -225,4 +225,4 @@ preonboarding-enterprise-title = Welcome to { -brand-short-name }
 # Subtitle of the Terms of Use modal shown at first run.
 # Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
 # about sending data to Mozilla, since data collection is managed by the organization.
-preonboarding-enterprise-subtitle = By continuing, you agree to the { -brand-product-name } Terms of Use and our Privacy Notice. Contact your administrator to learn more about your organization’s data policies.
+preonboarding-enterprise-subtitle = By continuing, you acknowledge receipt of the { -brand-product-name } Terms of Use and our Enterprise Privacy Notice. Contact your administrator to learn more about your organization’s data policies.
